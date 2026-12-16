@@ -1,30 +1,47 @@
 [
  {
-  "id": "8ec351e0b242d6ff5f647538cad3aebca1a60d93fed8e6ea1ef13fcc23c77880",
-  "company": "Assurant",
-  "title": "Software Engineering Intern",
-  "location_raw": "Remote - India",
-  "apply_url": "https://assurant.wd1.myworkdayjobs.com/en-US/external_limited_posting/job/India-Virtual/Software-Engineering-Intern_R-116291",
+  "id": "7b27c41c9a96207811e471fd39cbb4dac6ba1e79e7dc9d9e9f274f8e035b6368",
+  "company": "Bosch",
+  "title": "Application SW Developer - Model-based for Steering Platform",
+  "location_raw": "Coimbatore, India",
+  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167088911-application-sw-developer-model-based-for-steering-platform?oga=true",
   "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Remote (India)",
-  "experience_type": "Internship"
+  "role_category": "DevOps / Cloud",
+  "city": "Coimbatore",
+  "experience_type": "Unspecified"
  },
  {
-  "id": "ff62e049468e26b4de6b59f7208f58bc61319a002d44d92a29204a43fac14809",
-  "company": "Google",
-  "title": "Software Engineer - PhD - Early Career - 2027",
+  "id": "78520ca51ab21d7264ed73e6689439cda68c4885f23b9a241d6eaf32cefffaa3",
+  "company": "Bosch",
+  "title": "Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience",
   "location_raw": "Bengaluru, India",
-  "apply_url": "https://www.google.com/about/careers/applications/jobs/results/123199446065259206",
+  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678-embedded-software-engineer-with-automotive-ecu-product-test-concepts-development-and-hardware-design-validation-experience?oga=true",
   "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Hardware / Embedded",
+  "city": "Bengaluru",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "3020b6ec20345c9c3f055068d157baa74be22cc3a8cd1634351f3658e01bbb3e",
+  "company": "Hewlett Packard Enterprise",
+  "title": "System Software Engineer",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218336-1",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -32,6 +49,380 @@
   "role_category": "Software Engineering",
   "city": "Bengaluru",
   "experience_type": "Unspecified"
+ },
+ {
+  "id": "c8c51aa4e035d1734cd5b8392cb1c30013660ffb110ea5ec577342fcffe95b94",
+  "company": "Johnson & Johnson",
+  "title": "Junior SAP Datasphere Developer",
+  "location_raw": "Penjerla, India +1",
+  "apply_url": "https://jj.wd5.myworkdayjobs.com/en-US/jj/job/PENJERLA-Telangana-India/Junior-SAP-Datasphere-Developer_R-116331",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Other India",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "f4983b2ced4aca47413ef48c2c59a46949d81d2e04722eaa3a1f18373e9ecd48",
+  "company": "Red Hat",
+  "title": "Apprentice - Associate Software Engineer",
+  "location_raw": "Pune, India",
+  "apply_url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Pune",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "520d8e41ad40d961bd498d5ea89d3c6a5ed6b510fb358b95e44023ac671408eb",
+  "company": "TaskUs",
+  "title": "LZ Backends Intro - 12/21/2026 - 36",
+  "location_raw": "Navi Mumbai, India",
+  "apply_url": "https://taskus.wd1.myworkdayjobs.com/en-US/careers/job/Navi-Mumbai-India/LZ-Backends-Intro---12-21-2026---36_R_2612_16567",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Mumbai",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "112dde5a6a5aea750a6c525e06a672682f9d08f77b6d76cc85589d4a01a8952d",
+  "company": "Upwind",
+  "title": "Junior Cloud Security Validation Engineer",
+  "location_raw": "India",
+  "apply_url": "https://www.upwind.io/careers/junior-cloud-security-validation-engineer-a9-f58",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "DevOps / Cloud",
+  "city": "Other India",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "fcd7f327a0e259db1102841c72e9cefdbe2422d29561821cb7917b7fda6231b2",
+  "company": "Motorola Solutions",
+  "title": "GenAI & Machine Learning Intern",
+  "location_raw": "India",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Other India",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "b0e45e53df164ebb89024ae8193e5d3e6ba4ee56b1992e15227d96df36f20349",
+  "company": "Motorola Solutions",
+  "title": "AI Automation - Intern",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Bangalore-India/AI-Automation---Intern_R71000",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "cdcefbe4e6111ce8b1c0aa06ec78143ca50384b9016d45252cff77a6c95839dd",
+  "company": "PATH",
+  "title": "Data Analytics & AI Intern - Monitoring & Evaluation",
+  "location_raw": "Remote - Delhi, India +2",
+  "apply_url": "https://path.wd1.myworkdayjobs.com/en-US/external/job/India-Remote-New-Delhi/Data-Analytics---AI-Intern--Monitoring---Evaluation-_JR3017",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Delhi NCR",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "c0c6a69e8d5b4c0da0b072102cba5421b388d2d78cb889d0b71076323de72e54",
+  "company": "PayPal",
+  "title": "Data Science Intern",
+  "location_raw": "Chennai, India",
+  "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Chennai",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "14eba934c38f761224793e5f1559f9b895f0a27d42143a7da53ad70b644ead4e",
+  "company": "Seekho",
+  "title": "AI Intern - 6 Months Onsite Internship",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://apply.workable.com/seekho/j/7B13E288CD/",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "b3f3e0bd7e25d2b17fcceedfd2b4b993c6af1ddefd888f5b35abab117cba8714",
+  "company": "Flix",
+  "title": "Program Associate - Operations & AI Automation - Contractual - Delhi",
+  "location_raw": "Gurugram, India",
+  "apply_url": "https://flix.careers/job/8986278002?gh_jid=8986278002",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Delhi NCR",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "9d7ee39f970e2236293a4b8a9e27f405f2023864778540169df2a43c7ca3c493",
+  "company": "American Express",
+  "title": "Data Engineer I",
+  "location_raw": "Gurugram, India",
+  "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016777",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Data Science & Analytics",
+  "city": "Delhi NCR",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "8622bb8ad5c47126bf42d5fd4f09ab46084b2c03221be07e1699200193f721c7",
+  "company": "Red Hat",
+  "title": "Apprentice - Associate Data Scientist - AI & Data",
+  "location_raw": "Pune, India",
+  "apply_url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Pune",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "60c9077e18e176be8cc6b2a6b5dd245059972112db6c339fa68c6319d0a8a078",
+  "company": "Dun & Bradstreet",
+  "title": "Data Engineer I - R-19886",
+  "location_raw": "India",
+  "apply_url": "https://jobs.lever.co/dnb/f6a4fe79-0170-4a61-a571-372103189d70",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Data Science & Analytics",
+  "city": "Other India",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "d9e11fc35f0250be1b2f6433ddb51c387c4e390f8c93642bde5636507c8254a0",
+  "company": "Cigna",
+  "title": "HIH - Co-Op/Intern (Non-US Only)",
+  "location_raw": "Hyderabad, India",
+  "apply_url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015245",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Hyderabad",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "34045e89b97d2e98bec0fe3d227266a91357e65f44ca37d3288019f005bcb719",
+  "company": "Cigna",
+  "title": "HIH - Co-Op/Intern (Non-US Only)",
+  "location_raw": "Hyderabad, India",
+  "apply_url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015247",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Hyderabad",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "770bae858dfa4deee8907bb2ad690dc862992b42c701e25066423e1875b0fc7d",
+  "company": "Micron",
+  "title": "Intern , DRAM PE",
+  "location_raw": "Sanand - 303A - AT/SSD/MOD, India",
+  "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---DRAM-PE_JR112321",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Other India",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "fd943de3abb4f516ea9c7eda10ee640724e90591bcc734b8a9fac89201200581",
+  "company": "Micron",
+  "title": "Intern - AT Supply Management, Capital",
+  "location_raw": "Sanand - 303A - AT/SSD/MOD, India",
+  "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Intern---AT-Supply-Management--Capital_JR113021",
+  "posted_at": null,
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Other India",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "0891cb239640b6d55b89c52ac165f998c13dc6dc88a86dd97fd5b280088ce6f4",
+  "company": "Salesforce",
+  "title": "Summer 2027 Intern - Software Engineer",
+  "location_raw": "India - Bangalore; India - Hyderabad",
+  "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+  "posted_at": "2026-12-16T00:00:00Z",
+  "first_seen": "2026-12-14T16:51:27.704676Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Multiple / Pan-India",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "7104c99cbe9e272b469ce68951028180e19c9229e9de8a3eea3695c9d169911b",
+  "company": "Honeywell",
+  "title": "Intern (Bachelor's)",
+  "location_raw": "Gurugram, Haryana, India",
+  "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163543",
+  "posted_at": "2026-12-16T00:00:00Z",
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Delhi NCR",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "04aa3f1b7c0d67dd72a822af5e0e4be8e82cdadcc87511af5096912cc3f74fc7",
+  "company": "Honeywell",
+  "title": "Intern (Bachelor's)",
+  "location_raw": "Bengaluru, Karnataka, India",
+  "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163545",
+  "posted_at": "2026-12-16T00:00:00Z",
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "245d3cf77c9ace13e97e7e9496e4e9ca307e9232908620150710a79d7c438c0b",
+  "company": "Fiserv",
+  "title": "Technology Analyst Trainee (Apprentice)",
+  "location_raw": "Pune, Mahārāshtra, India",
+  "apply_url": "https://careers.fiserv.com/us/en/job/R-10406911",
+  "posted_at": "2026-12-16T00:00:00Z",
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Data Science & Analytics",
+  "city": "Pune",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "ae9272dfc7c11aaa5f6b96f4d7009593b7ca558dedbfa3c60fa1e6c11d54fe61",
+  "company": "Fiserv",
+  "title": "Technology Analyst Trainee (Apprentice)",
+  "location_raw": "Pune, Mahārāshtra, India",
+  "apply_url": "https://careers.fiserv.com/us/en/job/R-10406929",
+  "posted_at": "2026-12-16T00:00:00Z",
+  "first_seen": "2026-12-16T13:10:43.753996Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Data Science & Analytics",
+  "city": "Pune",
+  "experience_type": "Fresher / New Grad"
  },
  {
   "id": "09bd57720b9436e8050a8faf134751f40c0d74758881f40384a6de2986177129",
@@ -41,7 +432,7 @@
   "apply_url": "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218336",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -51,6 +442,193 @@
   "experience_type": "Unspecified"
  },
  {
+  "id": "0d2d7862c2c92840df71b36133bc7959ff9d6e0f0ffb8e6b8abf7533ae0aa301",
+  "company": "Motorola Solutions",
+  "title": "Internship Trainee - Data Infrastructure",
+  "location_raw": "Bangalore offsite, India",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "DevOps / Cloud",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "0e90db1c555f01892c4ee5c63e696f5a25180c2bf9d493e74d3bfe0536d0a176",
+  "company": "Hewlett Packard Enterprise",
+  "title": "External Intern",
+  "location_raw": "Bengaluru, Karnātaka, India",
+  "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "0f9028122a426634cf4b7ffda125ce28e9e3ada91997eeed40cb3af02127c9f3",
+  "company": "Genpact",
+  "title": "Interns",
+  "location_raw": "1401-G-India: JLN Marg, STPI, Jaipur",
+  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Jaipur",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "13cfac6eccb976c3178fcfec8a9a1b7bf7ab50789b188aadaedce470d1a3da33",
+  "company": "Valeo",
+  "title": "Intern - AI",
+  "location_raw": "Chennai",
+  "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
+  "city": "Chennai",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "166efde0c82ff86be8de7c07b36628e77d3426d67c7b541947812dceafb77092",
+  "company": "Tietoevry",
+  "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting - m/f/d",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671-junior-software-engineer-5g-ran-tieto-tech-consulting-m-f-d-?oga=true",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Bengaluru",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "1eba8bf3f837b929b62cc0add56fc4768721b568d610b9160d1b8c31467efcdb",
+  "company": "Q2",
+  "title": "Associate Software Developer in Test",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://q2ebanking.wd5.myworkdayjobs.com/en-US/q2/job/Bangalore-India/Associate-Software-Developer-in-Test_REQ-13159",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Bengaluru",
+  "experience_type": "Fresher / New Grad"
+ },
+ {
+  "id": "301dca2361bfa81194372098e4405326e6b0e16079203ed5a88af2626a87675a",
+  "company": "Valeo",
+  "title": "Intern",
+  "location_raw": "Chennai",
+  "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern_REQ2026082042",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Chennai",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "335f71b8ad3795181b852a606f75c6be4e7691e53a988400fb2bb0c93b535772",
+  "company": "Procore",
+  "title": "Software Engineer 1",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Bengaluru",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "34f7c1470e367cfb78f9a3e872852c811f3a433d17cac8c9e0c7ea6b0fa613ef",
+  "company": "CSG",
+  "title": "Software Development Engineer I-2",
+  "location_raw": "Remote - India",
+  "apply_url": "https://csgi.wd5.myworkdayjobs.com/en-US/csgcareers/job/India-Remote/Software-Development-Engineer-I-2_32212",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Remote (India)",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "4b53010aa415fc68592fe37bb2986ef65898d84d047a5c02541c5ebb59774654",
+  "company": "Valeo",
+  "title": "Intern - HSE",
+  "location_raw": "Ahmedabad",
+  "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Ahmedabad",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "4bd6bd3760b514d927034fa626f07b5eea4622f9578a7fe5a2b853d9c586fb1c",
+  "company": "Motorola Solutions",
+  "title": "Sales Cloud Intern",
+  "location_raw": "Bangalore offsite, India",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "DevOps / Cloud",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
   "id": "53c16285b4555ddeffb43f7caed9b2a1ea88e8498eda20d5e5e8a733c0e1dfa6",
   "company": "Hewlett Packard Enterprise",
   "title": "System Software Engineer",
@@ -58,7 +636,7 @@
   "apply_url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218336-2",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -75,7 +653,7 @@
   "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -85,258 +663,20 @@
   "experience_type": "Unspecified"
  },
  {
-  "id": "335f71b8ad3795181b852a606f75c6be4e7691e53a988400fb2bb0c93b535772",
-  "company": "Procore",
-  "title": "Software Engineer 1",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/IN---India---Bangalore/Software-Engineer-1_R0019243",
+  "id": "6438069fbeb1d858de29999a83d121e32630293684fc56f5753be035e9bd27e6",
+  "company": "Motorola Solutions",
+  "title": "GenAI & Machine Learning Intern",
+  "location_raw": "Bangalore offsite, India",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "166efde0c82ff86be8de7c07b36628e77d3426d67c7b541947812dceafb77092",
-  "company": "Tietoevry",
-  "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting - m/f/d",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671-junior-software-engineer-5g-ran-tieto-tech-consulting-m-f-d-?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Bengaluru",
-  "experience_type": "Fresher / New Grad"
- },
- {
-  "id": "9ed23a97832e088c441a884e244c5cb29da55d6f96a978dd65b019d6deda9798",
-  "company": "CAI",
-  "title": "DevOps/MLOps Engineer",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/India---Bengaluru/DevOps-MLOps-Engineer_R9129",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "DevOps / Cloud",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "34f7c1470e367cfb78f9a3e872852c811f3a433d17cac8c9e0c7ea6b0fa613ef",
-  "company": "CSG",
-  "title": "Software Development Engineer I-2",
-  "location_raw": "Remote - India",
-  "apply_url": "https://csgi.wd5.myworkdayjobs.com/en-US/csgcareers/job/India-Remote/Software-Development-Engineer-I-2_32212",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Remote (India)",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "e6dd1e37ca15756d14d5a9f96586f82c1f9d1fa71ecab4a568fb4db9d9513784",
-  "company": "KLA",
-  "title": "Software Engineer - Object Oriented - Java - C++ - C# - System Integration",
-  "location_raw": "Chennai, India",
-  "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Backend",
-  "city": "Chennai",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "2977da3c5790175cbc3d70849bb99848f06c5e365533308c60fb1ecdbd844df9",
-  "company": "PayPal",
-  "title": "Software Engineer - Back End",
-  "location_raw": "Bengaluru, India +1",
-  "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Back-End_R0139457-1",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Backend",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "392769a5b6a27ea51e9f75810c90c7c3e07a40e1336043a4f5774ad3aa2de4cd",
-  "company": "PayPal",
-  "title": "Software Engineer - Backend",
-  "location_raw": "Bengaluru, India +1",
-  "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer---Backend_R0139459",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Backend",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "1eba8bf3f837b929b62cc0add56fc4768721b568d610b9160d1b8c31467efcdb",
-  "company": "Q2",
-  "title": "Associate Software Developer in Test",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://q2ebanking.wd5.myworkdayjobs.com/en-US/q2/job/Bangalore-India/Associate-Software-Developer-in-Test_REQ-13159",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Bengaluru",
-  "experience_type": "Fresher / New Grad"
- },
- {
-  "id": "8cfb2481adc3a0b6c4d5cba52cfc9c083a3588a2e6bac4890150cfef5ea6a2fa",
-  "company": "PhonePe",
-  "title": "Data Scientist - ML - 3 to 5 years",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008594-data-scientist-ml-3-to-5-years-?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
+   "sarthzk"
   ],
   "closed_at": null,
   "role_category": "AI / ML",
   "city": "Bengaluru",
-  "experience_type": "Experienced"
- },
- {
-  "id": "dbfa2c277d79d98af8b5cd22f177688da3ad9222e3697a52c6e9cd5ade07a1e5",
-  "company": "American Express",
-  "title": "Analyst - Data Analytics",
-  "location_raw": "Gurugram, India",
-  "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017779",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Data Science & Analytics",
-  "city": "Delhi NCR",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "0fac06c0a78cbcbdfdaf827bdedfeac3a74c696900a283af56ff338988be9379",
-  "company": "Ecolab",
-  "title": "Associate AI Engineer",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://ecolab.wd1.myworkdayjobs.com/en-US/ecolab_external/job/IND---Karnataka---Bangalore---EDC/AI-Engineer_R00308714-1",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "AI / ML",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "d18b6f6e17df31b72e35e752bb88e183b7070f57560932ad60ea6a18baad2208",
-  "company": "RSM",
-  "title": "SMI Data Analyst 1",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://rsm.wd1.myworkdayjobs.com/en-US/rsmcareers/job/Bengaluru/SMI-Data-Analyst--1_JR119863",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Data Science & Analytics",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "828f560767eb8cfc8528f252fdd63ea8f294c09557f300315b24c149270f34c1",
-  "company": "Analog Devices",
-  "title": "Design Evaluation Intern",
-  "location_raw": "India, Bangalore, Nova",
-  "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Bengaluru",
-  "experience_type": "Internship"
- },
- {
-  "id": "aed254873f3dc18f8477fc5bd2fbb3649337102eb9ee61e29a6dac5410810349",
-  "company": "Genpact",
-  "title": "Interns",
-  "location_raw": "1401-G-India: Stellar, STPI, Noida",
-  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Delhi NCR",
-  "experience_type": "Internship"
- },
- {
-  "id": "0f9028122a426634cf4b7ffda125ce28e9e3ada91997eeed40cb3af02127c9f3",
-  "company": "Genpact",
-  "title": "Interns",
-  "location_raw": "1401-G-India: JLN Marg, STPI, Jaipur",
-  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10039723",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Jaipur",
   "experience_type": "Internship"
  },
  {
@@ -347,7 +687,7 @@
   "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039804",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -357,65 +697,14 @@
   "experience_type": "Internship"
  },
  {
-  "id": "fc8b36b9f0edd7dba88e688665c16805255fcb366f6e0427bd3a6c27a7b7efef",
-  "company": "Genpact",
-  "title": "Interns",
-  "location_raw": "1401-G-India: Imagine Tech Park, Plot no 6,Kolkata",
-  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039807",
+  "id": "828f560767eb8cfc8528f252fdd63ea8f294c09557f300315b24c149270f34c1",
+  "company": "Analog Devices",
+  "title": "Design Evaluation Intern",
+  "location_raw": "India, Bangalore, Nova",
+  "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Kolkata",
-  "experience_type": "Internship"
- },
- {
-  "id": "ec13452e8d0ed3528880bf9e054d0a341f6cc14fd25b0bdd17de2d65d5a0ec9a",
-  "company": "Genpact",
-  "title": "Interns",
-  "location_raw": "1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon",
-  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Interns_JR10040079",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Delhi NCR",
-  "experience_type": "Internship"
- },
- {
-  "id": "ea642796f2ec789a5a4d9a311458892de038913d2f683e2c5af6ff481632bc38",
-  "company": "Genpact",
-  "title": "Interns",
-  "location_raw": "1401-G-India: JLN Marg, STPI, Jaipur",
-  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10040440",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Jaipur",
-  "experience_type": "Internship"
- },
- {
-  "id": "e1f6d9660a1363cc78a88507fdd59acf42898a6978512ac913dc8f5b564a2d59",
-  "company": "Guidewire",
-  "title": "Marketplace and Technology Alliance Operations Intern",
-  "location_raw": "India - Bangalore",
-  "apply_url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -425,54 +714,37 @@
   "experience_type": "Internship"
  },
  {
-  "id": "0e90db1c555f01892c4ee5c63e696f5a25180c2bf9d493e74d3bfe0536d0a176",
-  "company": "Hewlett Packard Enterprise",
-  "title": "External Intern",
-  "location_raw": "Bengaluru, Karnātaka, India",
-  "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215608-1",
+  "id": "8cfb2481adc3a0b6c4d5cba52cfc9c083a3588a2e6bac4890150cfef5ea6a2fa",
+  "company": "PhonePe",
+  "title": "Data Scientist - ML - 3 to 5 years",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008594-data-scientist-ml-3-to-5-years-?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Bengaluru",
-  "experience_type": "Internship"
- },
- {
-  "id": "6438069fbeb1d858de29999a83d121e32630293684fc56f5753be035e9bd27e6",
-  "company": "Motorola Solutions",
-  "title": "GenAI & Machine Learning Intern",
-  "location_raw": "Bangalore offsite, India",
-  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256",
-  "posted_at": null,
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
+   "speedyapply"
   ],
   "closed_at": null,
   "role_category": "AI / ML",
   "city": "Bengaluru",
-  "experience_type": "Internship"
+  "experience_type": "Experienced"
  },
  {
-  "id": "0d2d7862c2c92840df71b36133bc7959ff9d6e0f0ffb8e6b8abf7533ae0aa301",
-  "company": "Motorola Solutions",
-  "title": "Internship Trainee - Data Infrastructure",
-  "location_raw": "Bangalore offsite, India",
-  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295",
+  "id": "8ec351e0b242d6ff5f647538cad3aebca1a60d93fed8e6ea1ef13fcc23c77880",
+  "company": "Assurant",
+  "title": "Software Engineering Intern",
+  "location_raw": "Remote - India",
+  "apply_url": "https://assurant.wd1.myworkdayjobs.com/en-US/external_limited_posting/job/India-Virtual/Software-Engineering-Intern_R-116291",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
-   "sarthzk"
+   "speedyapply"
   ],
   "closed_at": null,
-  "role_category": "DevOps / Cloud",
-  "city": "Bengaluru",
+  "role_category": "Software Engineering",
+  "city": "Remote (India)",
   "experience_type": "Internship"
  },
  {
@@ -483,7 +755,7 @@
   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -493,37 +765,37 @@
   "experience_type": "Internship"
  },
  {
-  "id": "4bd6bd3760b514d927034fa626f07b5eea4622f9578a7fe5a2b853d9c586fb1c",
-  "company": "Motorola Solutions",
-  "title": "Sales Cloud Intern",
-  "location_raw": "Bangalore offsite, India",
-  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626",
+  "id": "9ed23a97832e088c441a884e244c5cb29da55d6f96a978dd65b019d6deda9798",
+  "company": "CAI",
+  "title": "DevOps/MLOps Engineer",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/India---Bengaluru/DevOps-MLOps-Engineer_R9129",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
-   "sarthzk"
+   "speedyapply"
   ],
   "closed_at": null,
   "role_category": "DevOps / Cloud",
   "city": "Bengaluru",
-  "experience_type": "Internship"
+  "experience_type": "Unspecified"
  },
  {
-  "id": "b79f94dd5cf7947e4d0fbf0aadd081dbdd395d63c4e4bb5cc7d955f7902027bc",
-  "company": "Motorola Solutions",
-  "title": "AI Automation - Intern",
-  "location_raw": "Bangalore, India",
-  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Automation---Intern_R71000",
+  "id": "aed254873f3dc18f8477fc5bd2fbb3649337102eb9ee61e29a6dac5410810349",
+  "company": "Genpact",
+  "title": "Interns",
+  "location_raw": "1401-G-India: Stellar, STPI, Noida",
+  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Interns_JR10035701",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
   "closed_at": null,
-  "role_category": "AI / ML",
-  "city": "Bengaluru",
+  "role_category": "Other",
+  "city": "Delhi NCR",
   "experience_type": "Internship"
  },
  {
@@ -534,7 +806,7 @@
   "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---System-Contributor_REQ2024048083",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -544,55 +816,140 @@
   "experience_type": "Internship"
  },
  {
-  "id": "4b53010aa415fc68592fe37bb2986ef65898d84d047a5c02541c5ebb59774654",
-  "company": "Valeo",
-  "title": "Intern - HSE",
-  "location_raw": "Ahmedabad",
-  "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Ahmedabad/Intern---HSE_REQ2025057657",
+  "id": "d18b6f6e17df31b72e35e752bb88e183b7070f57560932ad60ea6a18baad2208",
+  "company": "RSM",
+  "title": "SMI Data Analyst 1",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://rsm.wd1.myworkdayjobs.com/en-US/rsmcareers/job/Bengaluru/SMI-Data-Analyst--1_JR119863",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Data Science & Analytics",
+  "city": "Bengaluru",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "dbfa2c277d79d98af8b5cd22f177688da3ad9222e3697a52c6e9cd5ade07a1e5",
+  "company": "American Express",
+  "title": "Analyst - Data Analytics",
+  "location_raw": "Gurugram, India",
+  "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017779",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Data Science & Analytics",
+  "city": "Delhi NCR",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "e1f6d9660a1363cc78a88507fdd59acf42898a6978512ac913dc8f5b564a2d59",
+  "company": "Guidewire",
+  "title": "Marketplace and Technology Alliance Operations Intern",
+  "location_raw": "India - Bangalore",
+  "apply_url": "https://guidewire.wd5.myworkdayjobs.com/External/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
   "closed_at": null,
   "role_category": "Other",
-  "city": "Ahmedabad",
+  "city": "Bengaluru",
   "experience_type": "Internship"
  },
  {
-  "id": "13cfac6eccb976c3178fcfec8a9a1b7bf7ab50789b188aadaedce470d1a3da33",
-  "company": "Valeo",
-  "title": "Intern - AI",
-  "location_raw": "Chennai",
-  "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319",
+  "id": "e6dd1e37ca15756d14d5a9f96586f82c1f9d1fa71ecab4a568fb4db9d9513784",
+  "company": "KLA",
+  "title": "Software Engineer - Object Oriented - Java - C++ - C# - System Integration",
+  "location_raw": "Chennai, India",
+  "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
-   "sarthzk"
+   "speedyapply"
   ],
   "closed_at": null,
-  "role_category": "AI / ML",
+  "role_category": "Backend",
   "city": "Chennai",
-  "experience_type": "Internship"
+  "experience_type": "Unspecified"
  },
  {
-  "id": "301dca2361bfa81194372098e4405326e6b0e16079203ed5a88af2626a87675a",
-  "company": "Valeo",
-  "title": "Intern",
-  "location_raw": "Chennai",
-  "apply_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern_REQ2026082042",
+  "id": "ea642796f2ec789a5a4d9a311458892de038913d2f683e2c5af6ff481632bc38",
+  "company": "Genpact",
+  "title": "Interns",
+  "location_raw": "1401-G-India: JLN Marg, STPI, Jaipur",
+  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-JLN-Marg-STPI-Jaipur/Interns_JR10040440",
   "posted_at": null,
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
   "closed_at": null,
   "role_category": "Other",
-  "city": "Chennai",
+  "city": "Jaipur",
   "experience_type": "Internship"
+ },
+ {
+  "id": "ec13452e8d0ed3528880bf9e054d0a341f6cc14fd25b0bdd17de2d65d5a0ec9a",
+  "company": "Genpact",
+  "title": "Interns",
+  "location_raw": "1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon",
+  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Interns_JR10040079",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Delhi NCR",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "fc8b36b9f0edd7dba88e688665c16805255fcb366f6e0427bd3a6c27a7b7efef",
+  "company": "Genpact",
+  "title": "Interns",
+  "location_raw": "1401-G-India: Imagine Tech Park, Plot no 6,Kolkata",
+  "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Interns_JR10039807",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Kolkata",
+  "experience_type": "Internship"
+ },
+ {
+  "id": "ff62e049468e26b4de6b59f7208f58bc61319a002d44d92a29204a43fac14809",
+  "company": "Google",
+  "title": "Software Engineer - PhD - Early Career - 2027",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://www.google.com/about/careers/applications/jobs/results/123199446065259206",
+  "posted_at": null,
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Bengaluru",
+  "experience_type": "Unspecified"
  },
  {
   "id": "192ac8a46479a78b3c745182cf98787755b93ec43f1b71acef14c1972d39221e",
@@ -602,7 +959,7 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1",
   "posted_at": "2026-12-15T00:00:00Z",
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -619,7 +976,7 @@
   "apply_url": "https://paypal.eightfold.ai/careers/job/274924005687",
   "posted_at": "2026-12-15T00:00:00Z",
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -629,23 +986,6 @@
   "experience_type": "Internship"
  },
  {
-  "id": "3fde63a211ecfc4de59e0cbe6a2e90eab7cecdbcac33e124231741863f401a27",
-  "company": "Fiserv",
-  "title": "Technology Analyst Trainee (Apprentice)",
-  "location_raw": "Pune, Mahārāshtra, India",
-  "apply_url": "https://careers.fiserv.com/us/en/job/R-10406930",
-  "posted_at": "2026-12-15T00:00:00Z",
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Data Science & Analytics",
-  "city": "Pune",
-  "experience_type": "Fresher / New Grad"
- },
- {
   "id": "199067307143ec0b27971d19fd54e6c1b1c508b9645c8d699360a62c3f9b53e4",
   "company": "Amazon",
   "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
@@ -653,30 +993,13 @@
   "apply_url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
   "posted_at": null,
   "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "surya"
   ],
   "closed_at": null,
   "role_category": "Software Engineering",
   "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "3c835fe01bb98522d6cbd7ddb14cc2721dff967bb0d1eeca3135360a27a8cbab",
-  "company": "Bosch",
-  "title": "Embedded software developer",
-  "location_raw": "Coimbatore, India",
-  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990-embedded-software-developer?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Hardware / Embedded",
-  "city": "Coimbatore",
   "experience_type": "Unspecified"
  },
  {
@@ -687,7 +1010,7 @@
   "apply_url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Bengaluru-India/Associate-Data-Analyst_2643073-1",
   "posted_at": null,
   "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -704,7 +1027,7 @@
   "apply_url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Bengaluru-India/Associate-Data-Analyst_2643075",
   "posted_at": null,
   "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -721,7 +1044,7 @@
   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591",
   "posted_at": null,
   "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -731,40 +1054,6 @@
   "experience_type": "Internship"
  },
  {
-  "id": "8d1f25a4e886e2e1281f42069d9c2761a5eb9c7b117a2b238a6850d0e195dbc6",
-  "company": "Bosch",
-  "title": "Embedded software developer",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198-embedded-software-developer?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Hardware / Embedded",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "a0a5f2d153f25beb968f94fd52e859c91166f0082001729a5363cae9e4209d0a",
-  "company": "Bosch",
-  "title": "Backend Developer - FastAPI - Python - AWS - MongoDB",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828398-backend-developer-fastapi-python-aws-mongodb-?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "DevOps / Cloud",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
   "id": "d026a150991ee38ab2624bafb9bb03f77745c85545b3c8a6c034a8022196fc74",
   "company": "Micron",
   "title": "Automation Intern",
@@ -772,7 +1061,7 @@
   "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303A---ATSSDMOD-India/Auotmation-Intern-Engineer_JR107398",
   "posted_at": null,
   "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -789,7 +1078,7 @@
   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/Intern_R5061434-2",
   "posted_at": null,
   "first_seen": "2026-12-14T16:51:27.704676Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -806,7 +1095,7 @@
   "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393556917519",
   "posted_at": "2026-12-14T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -816,20 +1105,20 @@
   "experience_type": "Internship"
  },
  {
-  "id": "cddd20c2e8ca7c6d11d573c8081343f4f5b739420a348529ec5b746e0b70400f",
-  "company": "HP",
-  "title": "College Intern - Technical",
-  "location_raw": "Bengaluru, Karnataka, India; Chennai, Tamil Nadu, India; Pune, Maharashtra, India; Gurugram, Haryana, India",
-  "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1",
+  "id": "b27592c33abe96325e0aece41f2c711d3633d92f789d4019a2b389d10e6d86a7",
+  "company": "Amazon",
+  "title": "Data Center Security Intern, Data Center Security",
+  "location_raw": "Mumbai, Maharashtra, India",
+  "apply_url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
   "posted_at": "2026-12-14T00:00:00Z",
-  "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "first_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
   "closed_at": null,
-  "role_category": "Other",
-  "city": "Multiple / Pan-India",
+  "role_category": "Data Science & Analytics",
+  "city": "Mumbai",
   "experience_type": "Internship"
  },
  {
@@ -840,7 +1129,7 @@
   "apply_url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514",
   "posted_at": "2026-12-14T00:00:00Z",
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -850,23 +1139,6 @@
   "experience_type": "Fresher / New Grad"
  },
  {
-  "id": "b27592c33abe96325e0aece41f2c711d3633d92f789d4019a2b389d10e6d86a7",
-  "company": "Amazon",
-  "title": "Data Center Security Intern, Data Center Security",
-  "location_raw": "Mumbai, Maharashtra, India",
-  "apply_url": "https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security",
-  "posted_at": "2026-12-14T00:00:00Z",
-  "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Data Science & Analytics",
-  "city": "Mumbai",
-  "experience_type": "Internship"
- },
- {
   "id": "10018c30745a7621fff34a643d87da46534cd4b99a9e6575ae2e67f0a14c75c2",
   "company": "Global Payments",
   "title": "Associate Software Engineer",
@@ -874,7 +1146,7 @@
   "apply_url": "https://tsys.wd1.myworkdayjobs.com/en-US/tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075295",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -891,7 +1163,7 @@
   "apply_url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/India---Bengaluru/Full-Stack-AI-Engineer_R0057067-2",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -908,7 +1180,7 @@
   "apply_url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -925,7 +1197,7 @@
   "apply_url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Hyderabad/Full-Stack-Developer-Submission-Data-and-Content-Generation---Reuse--AIDCG----Pharma-R-D_202607-119670",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -942,7 +1214,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017387156-data-analyst-i?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -959,7 +1231,7 @@
   "apply_url": "https://tsys.wd1.myworkdayjobs.com/en-US/tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075299",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -976,7 +1248,7 @@
   "apply_url": "https://tsys.wd1.myworkdayjobs.com/en-US/tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075298-1",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -993,7 +1265,7 @@
   "apply_url": "https://outpace.in/careers/co/mumbai/54.A65/data-analyst-portuguese-job-code-64/all/",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1010,7 +1282,7 @@
   "apply_url": "https://tsys.wd1.myworkdayjobs.com/en-US/tsys/job/PUNE--INDIA/Associate-Software-Engineer_R0075297",
   "posted_at": null,
   "first_seen": "2026-12-13T15:30:45.436314Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1027,7 +1299,7 @@
   "apply_url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421",
   "posted_at": "2026-12-13T00:00:00Z",
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1044,7 +1316,7 @@
   "apply_url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017162",
   "posted_at": "2026-12-13T00:00:00Z",
   "first_seen": "2026-11-30T11:02:28.037461Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1061,7 +1333,7 @@
   "apply_url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437",
   "posted_at": "2026-12-13T00:00:00Z",
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1078,7 +1350,7 @@
   "apply_url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/India--Mumbai--Mumbai-Development-Center---EPD/Junior-Research-Scientist_31169063-1",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1095,7 +1367,7 @@
   "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1112,30 +1384,13 @@
   "apply_url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Hyderabad/AI---ML-Engineer_ATCI-5949880-S2078273-1",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "AI / ML",
   "city": "Hyderabad",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "1dd21b6254b6d0e3e784724d4050a81e96044f85a43e400f1cc22ce438e81833",
-  "company": "KLA",
-  "title": "Software Quality Engineer",
-  "location_raw": "Chennai, India",
-  "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Software-Quality-Engineer_2641383",
-  "posted_at": null,
-  "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Chennai",
   "experience_type": "Unspecified"
  },
  {
@@ -1146,7 +1401,7 @@
   "apply_url": "https://solvative.breezy.hr/p/e9e81c78253b-junior-boomi-developer",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1156,23 +1411,6 @@
   "experience_type": "Fresher / New Grad"
  },
  {
-  "id": "3d3891efded951368b33c35314cbd7b93e611421701a0a31717d46a9b745d137",
-  "company": "Amazon",
-  "title": "Applied Scientist I - Amazon Supply Chain Services",
-  "location_raw": "Gurugram, India",
-  "apply_url": "https://www.amazon.jobs/jobs/10624110/apply",
-  "posted_at": null,
-  "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "AI / ML",
-  "city": "Delhi NCR",
-  "experience_type": "Unspecified"
- },
- {
   "id": "7055e462dc79b290d12e6787f9804644907a6c91f36a005069033e9e252e0e09",
   "company": "Google",
   "title": "Software Engineer - ML Infrastructure - PhD - Early Career - 2027",
@@ -1180,7 +1418,7 @@
   "apply_url": "https://www.google.com/about/careers/applications/jobs/results/139786798740972230",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1197,7 +1435,7 @@
   "apply_url": "https://corrohealth.wd1.myworkdayjobs.com/en-US/corrohealthindia/job/Noida-Luminaire/AI---Engineer-1_JR106882",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1214,7 +1452,7 @@
   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Chennai/Embedded-SW-Quality-Test-Engineer_R5059654-1",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1231,7 +1469,7 @@
   "apply_url": "https://app.dover.io/apply/job/75918233-2fc9-4916-b783-3a972ceeba73/",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1248,7 +1486,7 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Software-Engineer_2031618-2",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1265,7 +1503,7 @@
   "apply_url": "https://global-sas.icims.com/jobs/43481/technical-intern--ai-%26-industrial-analytics-engineering-%7c-careerstart-internship-program--%c2%a0/job",
   "posted_at": null,
   "first_seen": "2026-12-11T17:38:11.716963Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1282,7 +1520,7 @@
   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163887",
   "posted_at": "2026-12-11T00:00:00Z",
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1299,7 +1537,7 @@
   "apply_url": "https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/India---Chennai/Associate--Associate-Data-Manager--Clinical-Data-Sciences_4969216",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1316,7 +1554,7 @@
   "apply_url": "https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1333,7 +1571,7 @@
   "apply_url": "https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1350,30 +1588,13 @@
   "apply_url": "https://www.amazon.jobs/jobs/10624190/apply",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "Data Science & Analytics",
   "city": "Hyderabad",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "44545109bd50562daa8c5d2d2c0b8ac8630ba2b8f6e070ee3b4f9ace423b8d14",
-  "company": "Amazon",
-  "title": "Front End Engineer II",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://www.amazon.jobs/jobs/10595616/apply",
-  "posted_at": null,
-  "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Frontend",
-  "city": "Bengaluru",
   "experience_type": "Unspecified"
  },
  {
@@ -1384,7 +1605,7 @@
   "apply_url": "https://onetp.wd1.myworkdayjobs.com/en-US/teleperformance/job/INT-Thane/AI-Support-Analyst_REQ-2026-66191",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1401,7 +1622,7 @@
   "apply_url": "https://quadeye.zohorecruit.in/jobs/Careers/10",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1418,7 +1639,7 @@
   "apply_url": "https://quadeye.zohorecruit.in/jobs/Careers/12",
   "posted_at": null,
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1435,7 +1656,7 @@
   "apply_url": "https://careers.qualcomm.com/careers/job/446719785836",
   "posted_at": "2026-12-10T00:00:00Z",
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1452,7 +1673,7 @@
   "apply_url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
   "posted_at": "2026-12-10T00:00:00Z",
   "first_seen": "2026-12-10T16:21:47.812558Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1469,7 +1690,7 @@
   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Power-Systems-Intern_R5049954-1",
   "posted_at": "2026-12-10T00:00:00Z",
   "first_seen": "2026-11-26T10:28:01.282393Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1486,7 +1707,7 @@
   "apply_url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1503,30 +1724,13 @@
   "apply_url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-I--ITC_R-97110",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "Software Engineering",
   "city": "Other India",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "20fa8174b4120534ad88722aee31a03dafb113f864894b0309fe6feef82797a4",
-  "company": "Uber",
-  "title": "Applications Developer I",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://www.uber.com/global/en/careers/list/303669",
-  "posted_at": null,
-  "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Bengaluru",
   "experience_type": "Unspecified"
  },
  {
@@ -1537,7 +1741,7 @@
   "apply_url": "https://huron.wd1.myworkdayjobs.com/en-US/huroncareers/job/Bangalore-India---Outer-Ring-Road/Associate-Software-Engineer-Salesforce_JR-0017427-1",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1554,7 +1758,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144-site-reliability-engineer-big-data-1-to-3-years-?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1571,7 +1775,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008138-site-reliability-engineer-aws-1-to-4-years-bangalore?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1588,7 +1792,7 @@
   "apply_url": "https://apply.workable.com/capgemini-insurance/j/6A435DB8CE/",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1605,7 +1809,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165981519-software-test-engineer?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1622,7 +1826,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/Data-Engineer---Big-Data--Spark--Python--and-Scala_261012033",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1639,7 +1843,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10623018/apply",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1656,7 +1860,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017299276-ai-ml-data-scientist-i?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1673,7 +1877,7 @@
   "apply_url": "https://aviatrix.com/careers/?gh_jid=4759953005",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1690,7 +1894,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer-Programmer-Analyst_261006953",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1707,7 +1911,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10574806/apply",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1724,7 +1928,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165981739-software-test-engineer?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1741,7 +1945,7 @@
   "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/IND---Maharashtra---Pune/AI-ML-Compiler---Runtime-Software-Engineer_JR-2602192-1",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1758,7 +1962,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer-Programmer-Analyst_261007639",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1775,7 +1979,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10616803/apply",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1792,7 +1996,7 @@
   "apply_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/IN-TS-HYDERABAD-B3F7--DLF-Cybercity-Gachibowli--DLF-CYBERCITY-GACHIBOWLI-B3F7-7th-Fl-in-Block-3/Associate-Engineer--C-C---OpenGL-1-3-years-Hyderabad-_01873335",
   "posted_at": null,
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1809,7 +2013,7 @@
   "apply_url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
   "posted_at": "2026-12-09T00:00:00Z",
   "first_seen": "2026-12-09T14:15:27.393976Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1826,7 +2030,7 @@
   "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1843,7 +2047,7 @@
   "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1860,12 +2064,29 @@
   "apply_url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Bangalore-Area/PM-Business-Analytics-Solution-Developer_JR10463474",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "Data Science & Analytics",
+  "city": "Bengaluru",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "61859f2c47800b9e1f767ae519c4c70ccfaa8bcc94a2263a8ef641e052a12aae",
+  "company": "HSBC",
+  "title": "AI Engineer - Contractual role",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://portal.careers.hsbc.com/careers/job/563774612258964",
+  "posted_at": null,
+  "first_seen": "2026-12-08T12:49:30.066748Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "AI / ML",
   "city": "Bengaluru",
   "experience_type": "Unspecified"
  },
@@ -1877,7 +2098,7 @@
   "apply_url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Bangalore-Area/PM-Business-Data-Analyst---Single-Aisle-Programme_JR10463407",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1894,7 +2115,7 @@
   "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/crm_experienced_careers_site/job/Bangalore/AES-Salesforce-Developer---Associate_777068WD",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1911,7 +2132,7 @@
   "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1928,7 +2149,7 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Software-Engineer_2032521-1",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1945,7 +2166,7 @@
   "apply_url": "https://careers.qualcomm.com/careers/job/446722458331",
   "posted_at": null,
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -1962,7 +2183,7 @@
   "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
   "posted_at": "2026-12-08T00:00:00Z",
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1979,7 +2200,7 @@
   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163541",
   "posted_at": "2026-12-08T00:00:00Z",
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -1996,7 +2217,7 @@
   "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629",
   "posted_at": null,
   "first_seen": "2026-12-07T10:58:37.705226Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2013,7 +2234,7 @@
   "apply_url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1",
   "posted_at": "2026-12-07T00:00:00Z",
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2030,7 +2251,7 @@
   "apply_url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035",
   "posted_at": "2026-12-07T00:00:00Z",
   "first_seen": "2026-12-08T12:49:30.066748Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2047,7 +2268,7 @@
   "apply_url": "https://changejar.applytojob.com/apply/as8bGIhrj7/AI-Video-Editor-Intern",
   "posted_at": null,
   "first_seen": "2026-12-06T09:52:57.073092Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2057,6 +2278,23 @@
   "experience_type": "Internship"
  },
  {
+  "id": "6f9c3e4883a59d9aad7e2fde388c74ea285f9dc750f0b58bfb4959f039822e24",
+  "company": "Honeywell",
+  "title": "Software Engr I",
+  "location_raw": "Bengaluru, India",
+  "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161543",
+  "posted_at": null,
+  "first_seen": "2026-12-06T09:52:57.073092Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "Software Engineering",
+  "city": "Bengaluru",
+  "experience_type": "Unspecified"
+ },
+ {
   "id": "a41c4b337ff66f23eb92460b50806b5cd39f135e7c6df949d53086799363c32c",
   "company": "Advance Auto Parts",
   "title": "Junior Data Engineer",
@@ -2064,7 +2302,7 @@
   "apply_url": "https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Hyderabad-India/Junior-Data-Engineer_R-0621868",
   "posted_at": null,
   "first_seen": "2026-12-06T09:52:57.073092Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2081,7 +2319,7 @@
   "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004",
   "posted_at": null,
   "first_seen": "2026-12-06T09:52:57.073092Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2098,7 +2336,7 @@
   "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Tech-Program-Project-Mgr_2638281-1",
   "posted_at": null,
   "first_seen": "2026-12-06T09:52:57.073092Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2115,7 +2353,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10620761/apply",
   "posted_at": null,
   "first_seen": "2026-12-06T09:52:57.073092Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2132,7 +2370,7 @@
   "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801916",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2149,7 +2387,7 @@
   "apply_url": "https://careers-hyland.icims.com/jobs/15056/cloud-support-analyst/job",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2166,7 +2404,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007750-software-engineer-ios-?oga=true",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2183,7 +2421,7 @@
   "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2200,7 +2438,7 @@
   "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Intern_R-801914",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2217,7 +2455,7 @@
   "apply_url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/185273",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2234,7 +2472,7 @@
   "apply_url": "https://jiostar.wd102.myworkdayjobs.com/en-US/jiostar/job/Mumbai---Urmi/Assistant-Manager---Data-Science-and-Analytics_JR12662",
   "posted_at": null,
   "first_seen": "2026-12-05T10:11:33.154710Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2251,7 +2489,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10617967/apply",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2268,7 +2506,7 @@
   "apply_url": "https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Support-Office-India/Associate-AI-Scientist_R640399",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2285,7 +2523,7 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Software-Engineer_2031208-1",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2302,7 +2540,7 @@
   "apply_url": "https://qubecinema.applytojob.com/apply/ayiYp5Wt3E/AI-Video-Creator-Intern-Generative-Media-Brand-Storytelling",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2319,7 +2557,7 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Software-Engineer_2031354",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2336,7 +2574,7 @@
   "apply_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578272",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2353,7 +2591,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10616535/apply",
   "posted_at": null,
   "first_seen": "2026-12-04T02:51:08.527225Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2370,7 +2608,7 @@
   "apply_url": "https://eaton.eightfold.ai/careers/job/687239705382",
   "posted_at": "2026-12-03T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -2387,7 +2625,7 @@
   "apply_url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
   "posted_at": null,
   "first_seen": "2026-12-02T23:51:37.875673Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2404,7 +2642,7 @@
   "apply_url": "https://apply.workable.com/richpanel-1/j/A77CD637AC/",
   "posted_at": null,
   "first_seen": "2026-12-02T23:51:37.875673Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2421,13 +2659,30 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Cloud-Engineer_2032930-1",
   "posted_at": null,
   "first_seen": "2026-12-02T23:51:37.875673Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "DevOps / Cloud",
   "city": "Bengaluru",
+  "experience_type": "Unspecified"
+ },
+ {
+  "id": "da656b877d678d7e4fc3ecaae9da94cda85c6264577d500199b3b979238fedf2",
+  "company": "Blue Yonder",
+  "title": "Associate Technical Consultant - Cloud - Application Support -OMS -RCA",
+  "location_raw": "Coimbatore, India",
+  "apply_url": "https://jda.wd5.myworkdayjobs.com/en-US/jda_careers/job/IND---Coimbatore-708/Associate-Technical-Consultant---Cloud---Performance-Engineering-Jmeter-Sql_261661",
+  "posted_at": null,
+  "first_seen": "2026-12-02T23:51:37.875673Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "speedyapply"
+  ],
+  "closed_at": null,
+  "role_category": "DevOps / Cloud",
+  "city": "Coimbatore",
   "experience_type": "Unspecified"
  },
  {
@@ -2438,7 +2693,7 @@
   "apply_url": "https://careers.aqr.com/jobs?gh_jid=8432928&gh_jid=8432928",
   "posted_at": null,
   "first_seen": "2026-12-02T23:51:37.875673Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2455,7 +2710,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10618216/apply",
   "posted_at": null,
   "first_seen": "2026-12-02T23:51:37.875673Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2472,7 +2727,7 @@
   "apply_url": "https://dexcom.wd1.myworkdayjobs.com/en-US/dexcom/job/Bengaluru-India/Junior-Associate-Data-Engineer--Platform-and-Reliability-_JR122156",
   "posted_at": null,
   "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2489,7 +2744,7 @@
   "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Bangalore-India/Data-Engineer_2029407-1",
   "posted_at": null,
   "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2506,30 +2761,13 @@
   "apply_url": "https://regalrexnord.wd1.myworkdayjobs.com/en-US/careers/job/Hyderabad-Telangana-India/IT-Software-Engineer-I_R26_03803",
   "posted_at": null,
   "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "Software Engineering",
   "city": "Hyderabad",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "4bcb45b0596d6e69fc9274e22ca046c0bfbe86b39a0d12c8911aa66e38f177f6",
-  "company": "Nielsen",
-  "title": "AI / ML Data Scientist I",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017122296-ai-ml-data-scientist-i?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "AI / ML",
-  "city": "Bengaluru",
   "experience_type": "Unspecified"
  },
  {
@@ -2540,30 +2778,13 @@
   "apply_url": "https://jobs.lever.co/weloglobal/ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
   "posted_at": null,
   "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "AI / ML",
   "city": "Delhi NCR",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "706f49006a69a0a1f7ee315f04aec9123d4d5504bf5a99d2f4a8991a535c6f03",
-  "company": "DigitalOcean",
-  "title": "Cloud Operations Engineer I",
-  "location_raw": "Hyderabad, India",
-  "apply_url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8192965",
-  "posted_at": null,
-  "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "DevOps / Cloud",
-  "city": "Hyderabad",
   "experience_type": "Unspecified"
  },
  {
@@ -2574,7 +2795,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10565538/apply",
   "posted_at": null,
   "first_seen": "2026-12-01T18:37:29.192829Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2591,7 +2812,7 @@
   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162850",
   "posted_at": null,
   "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2608,7 +2829,7 @@
   "apply_url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/189478",
   "posted_at": null,
   "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2625,7 +2846,7 @@
   "apply_url": "https://apply.workable.com/digitals/j/DFC5FDEFE5/",
   "posted_at": null,
   "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2642,7 +2863,7 @@
   "apply_url": "https://qualys.wd5.myworkdayjobs.com/en-US/careers/job/Pune/Software-Engineer_R0004959",
   "posted_at": null,
   "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2652,55 +2873,21 @@
   "experience_type": "Unspecified"
  },
  {
-  "id": "939aa75849288f475caf605a632f7cd2de2d63253bdebc77e5a92dea22d0c99c",
-  "company": "Qualys",
-  "title": "Software Engineer",
-  "location_raw": "Pune, India",
-  "apply_url": "https://qualys.wd5.myworkdayjobs.com/en-US/careers/job/Pune/Software-Engineer_R0004977",
+  "id": "9325771d64651cb868d8fedf53feb2f8cb2b9326a76134e2d25337e3404c2ae6",
+  "company": "Oracle",
+  "title": "CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience",
+  "location_raw": "Hyderabad, India +1",
+  "apply_url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351692",
   "posted_at": null,
   "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Pune",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "94eb0e7b2fe852aae39752c2e48f43423d998fa3354f27fcfb1a6e6c9211c6d0",
-  "company": "Bosch",
-  "title": "Generative AI & Agent Systems Engineer",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163962938-generative-ai-agent-systems-engineer?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "AI / ML",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "ab15a136d7a882b5b2aa391fb24140ece78b616d8ca61f16dd19483c5d6d7c78",
-  "company": "Honeywell",
-  "title": "Software Engr I",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161459",
-  "posted_at": null,
-  "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
+  "role_category": "DevOps / Cloud",
+  "city": "Hyderabad",
+  "experience_type": "Experienced"
  },
  {
   "id": "af533fc639c089aaee7501ffe40520295099eacab8a00fc9b038ae6befc5f35d",
@@ -2710,30 +2897,13 @@
   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162410",
   "posted_at": null,
   "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "Software Engineering",
   "city": "Other India",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "caa974cd0ee22f8f6381f7fcb7191adeeafb3b2673613b441e72e5bd8130b1f5",
-  "company": "Bosch",
-  "title": "Generative AI & Agent Systems Engineer",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963058-generative-ai-agent-systems-engineer?oga=true",
-  "posted_at": null,
-  "first_seen": "2026-11-29T09:50:41.108000Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "AI / ML",
-  "city": "Bengaluru",
   "experience_type": "Unspecified"
  },
  {
@@ -2744,7 +2914,7 @@
   "apply_url": "https://careers.qualcomm.com/careers/job/446722234783",
   "posted_at": null,
   "first_seen": "2026-11-28T09:47:01.820500Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2761,7 +2931,7 @@
   "apply_url": "https://careers.qualcomm.com/careers/job/446721041865",
   "posted_at": null,
   "first_seen": "2026-11-28T09:47:01.820500Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2778,7 +2948,7 @@
   "apply_url": "https://careers.qualcomm.com/careers/job/446722208738",
   "posted_at": null,
   "first_seen": "2026-11-28T09:47:01.820500Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2795,7 +2965,7 @@
   "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557050388",
   "posted_at": null,
   "first_seen": "2026-11-28T09:47:01.820500Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2812,7 +2982,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10611254/apply",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2829,7 +2999,7 @@
   "apply_url": "https://boards.eu.greenhouse.io/nice/jobs/5044602101?gh_jid=5044602101",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2846,7 +3016,7 @@
   "apply_url": "https://invitetoapply-india-symplr.icims.com/jobs/2814/services-software-engineer-%28in%29/job",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2863,7 +3033,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10609447/apply",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2880,7 +3050,7 @@
   "apply_url": "https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Pune-India/Associate-Software-Analyst_JR113045",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2897,7 +3067,7 @@
   "apply_url": "https://solenis.wd1.myworkdayjobs.com/en-US/solenis/job/Hyderabad-India/Data-Analyst_R0034547",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2914,7 +3084,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10606600/apply",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2931,7 +3101,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10611128/apply",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2948,7 +3118,7 @@
   "apply_url": "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Pune-IND/XMLNAME-509647---Senior-Associate---Controls-Delivery_R251000068-1",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2965,7 +3135,7 @@
   "apply_url": "https://invitetoapply-india-symplr.icims.com/jobs/2813/services-software-engineer-%28in%29/job",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2982,7 +3152,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer-Programmer-Analyst_261008221",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -2999,7 +3169,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163675569-generative-ai-agent-systems-engineer?oga=true",
   "posted_at": null,
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3016,7 +3186,7 @@
   "apply_url": "https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition",
   "posted_at": null,
   "first_seen": "2026-11-26T10:28:01.282393Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "surya"
   ],
@@ -3026,6 +3196,23 @@
   "experience_type": "Unspecified"
  },
  {
+  "id": "d4db6f6e9ee0695f22237992e6fced51249adb01ec6c5fa08874bfa8136ab6d7",
+  "company": "GE Vernova",
+  "title": "Intern – Aero-Thermal Science",
+  "location_raw": "Bengaluru",
+  "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/Intern---Aero-Thermal-Science_R5053778-1",
+  "posted_at": null,
+  "first_seen": "2026-11-26T10:28:01.282393Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
   "id": "45152cf26a8d49547a07aedeba5d3de751a96042ad30c8aa0ab718160ade460d",
   "company": "Rubrik",
   "title": "Software Engineer (UI) - Winter Intern",
@@ -3033,7 +3220,7 @@
   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
   "posted_at": "2026-11-26T00:00:00Z",
   "first_seen": "2026-11-26T10:28:01.282393Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk",
    "speedyapply"
@@ -3051,7 +3238,7 @@
   "apply_url": "https://eaton.eightfold.ai/careers/job/687240496622",
   "posted_at": "2026-11-26T00:00:00Z",
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -3068,7 +3255,7 @@
   "apply_url": "https://eaton.eightfold.ai/careers/job/687240496341",
   "posted_at": "2026-11-26T00:00:00Z",
   "first_seen": "2026-11-27T10:30:42.580929Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -3085,7 +3272,7 @@
   "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Eng--Artificial-Intelligence_2643240-1",
   "posted_at": null,
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3102,7 +3289,7 @@
   "apply_url": "https://gartner.wd5.myworkdayjobs.com/en-US/ext/job/Gurgaon/Associate-Data-Analyst_116121",
   "posted_at": null,
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3119,7 +3306,7 @@
   "apply_url": "https://parexel.wd1.myworkdayjobs.com/en-US/parexel_external_careers/job/India---Hyderabad/Software-Engineer_R0000047868",
   "posted_at": null,
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3136,7 +3323,7 @@
   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Fullstack-Engineer-4--years-JAVA--Angular-Spring--SpringBoot--Restful-web-services--MySql--Gradle--Maven-_R70694",
   "posted_at": null,
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3153,7 +3340,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10611291/apply",
   "posted_at": null,
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3170,7 +3357,7 @@
   "apply_url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Bengaluru-IN/Engineer-Software-Testing_R00271064",
   "posted_at": null,
   "first_seen": "2026-11-25T10:52:41.027437Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3187,7 +3374,7 @@
   "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149",
   "posted_at": null,
   "first_seen": "2026-11-23T10:17:59.602866Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3204,7 +3391,7 @@
   "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/crm_experienced_careers_site/job/Bangalore/MS---IT-Infra-Cloud----Associate-Analyst----ITAM--operate_767221WD",
   "posted_at": null,
   "first_seen": "2026-11-23T10:17:59.602866Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3221,7 +3408,7 @@
   "apply_url": "https://jobs.apple.com/en-us/details/200696143-1052",
   "posted_at": null,
   "first_seen": "2026-11-23T10:17:59.602866Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3238,7 +3425,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10580013/apply",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3255,7 +3442,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Full-Stack-Java-and-Angular-Developer_261005495-1",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3272,7 +3459,7 @@
   "apply_url": "https://outpace.in/careers/co/mumbai/56.A66/data-analyst-japanese-job-code-73/all/",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3289,7 +3476,7 @@
   "apply_url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Bangalore-Area/Technical-Data-Analyst-Intern_JR10449392",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3306,7 +3493,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10595195/apply",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3323,46 +3510,12 @@
   "apply_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8951153002",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
   "closed_at": null,
   "role_category": "AI / ML",
-  "city": "Bengaluru",
-  "experience_type": "Unspecified"
- },
- {
-  "id": "c9106a61184c1e281f5352eadf4ac96eb6b541b94cb5987d38acb5ffb34f5950",
-  "company": "Marsh McLennan",
-  "title": "Oliver Wyman - Data & Analytics Summer Internship 2027 - Newcastle",
-  "location_raw": "Bānk, India",
-  "apply_url": "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Summer-Internship-2027---Newcastle_R_364984",
-  "posted_at": null,
-  "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Data Science & Analytics",
-  "city": "Other India",
-  "experience_type": "Internship"
- },
- {
-  "id": "d29d06f8c183770b77edac7fab08fcf471f3ceabfa0e86168dc4214c53a8a3d8",
-  "company": "JLL",
-  "title": "Data Engineer 1",
-  "location_raw": "Bengaluru, India",
-  "apply_url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Bengaluru-KA/Data-Engineer-1_REQ544992",
-  "posted_at": null,
-  "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Data Science & Analytics",
   "city": "Bengaluru",
   "experience_type": "Unspecified"
  },
@@ -3374,7 +3527,7 @@
   "apply_url": "https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Chennai-India/Firmware-Engineer_148745",
   "posted_at": null,
   "first_seen": "2026-11-21T09:12:32.523281Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3391,7 +3544,7 @@
   "apply_url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
   "posted_at": null,
   "first_seen": "2026-11-20T09:39:49.105087Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3408,7 +3561,7 @@
   "apply_url": "https://centricsoftware.wd501.myworkdayjobs.com/en-US/centric/job/Andhra-Pradesh-India/Jr-AI-Engineer_JR458",
   "posted_at": null,
   "first_seen": "2026-11-20T09:39:49.105087Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3425,7 +3578,7 @@
   "apply_url": "https://www.google.com/about/careers/applications/jobs/results/96475915810153158",
   "posted_at": null,
   "first_seen": "2026-11-20T09:39:49.105087Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3442,7 +3595,7 @@
   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162282",
   "posted_at": "2026-11-20T00:00:00Z",
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -3459,7 +3612,7 @@
   "apply_url": "https://app.dover.io/apply/job/9b63bd25-9ca4-4fda-9866-917273b896c4/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3476,7 +3629,7 @@
   "apply_url": "https://app.dover.io/apply/job/55e95e2b-bb6a-4c06-ae49-ca2aaa5d36ba/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3493,7 +3646,7 @@
   "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Software-Quality-Engineer_2641378",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3510,7 +3663,7 @@
   "apply_url": "https://app.dover.io/apply/job/cfa6913f-7ee2-466f-8097-1e8c7afd5942/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3527,7 +3680,7 @@
   "apply_url": "https://app.dover.io/apply/job/77bfe84c-1c21-4116-b599-abc383009898/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3544,7 +3697,7 @@
   "apply_url": "https://app.dover.io/apply/job/25724642-9216-4ad8-b0fd-fce0151eee35/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3561,7 +3714,7 @@
   "apply_url": "https://app.dover.io/apply/job/577d81ef-4565-4516-810b-5cdc39630d66/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3578,7 +3731,7 @@
   "apply_url": "https://app.dover.io/apply/job/da5d2fd4-5cb2-4f8d-9d65-7e0a8efd40ac/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3595,7 +3748,7 @@
   "apply_url": "https://job-boards.greenhouse.io/superapp/jobs/8859685002",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3612,7 +3765,7 @@
   "apply_url": "https://app.dover.io/apply/job/27619337-7fc7-422e-99ee-af4849bcf8c4/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3629,7 +3782,7 @@
   "apply_url": "https://app.dover.io/apply/job/fa1b6d3e-7199-49eb-96d7-8415f8128e54/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3646,7 +3799,7 @@
   "apply_url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3663,7 +3816,7 @@
   "apply_url": "https://app.dover.io/apply/job/4ff390f8-6b00-4a36-9702-61c4632a5dbc/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3680,7 +3833,7 @@
   "apply_url": "https://app.dover.io/apply/job/910ad71b-6da7-4182-b892-b98927391dbf/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3697,7 +3850,7 @@
   "apply_url": "https://app.dover.io/apply/job/16e58ae6-e7ae-44e2-b1ca-89deef87e1da/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3714,7 +3867,7 @@
   "apply_url": "https://careers.neolytix.com/apply/t4EzWSQ646/Associate-AI-Automation-Developer",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3731,7 +3884,7 @@
   "apply_url": "https://app.dover.io/apply/job/e7d57faf-9635-49e3-ac3d-a88e726cb921/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3748,7 +3901,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10605737/apply",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3765,7 +3918,7 @@
   "apply_url": "https://apply.workable.com/capgemini-insurance/j/981B712B42/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3782,7 +3935,7 @@
   "apply_url": "https://app.dover.io/apply/job/cb1eb5cd-f437-4a87-85c6-5c5686fa587f/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3799,7 +3952,7 @@
   "apply_url": "https://apply.workable.com/capgemini-insurance/j/4AA6157597/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3816,7 +3969,7 @@
   "apply_url": "https://apply.workable.com/capgemini-insurance/j/D8CA30AB85/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3833,7 +3986,7 @@
   "apply_url": "https://app.dover.io/apply/job/65e62f56-3224-48cb-bd2a-8b4a1a2a3a7b/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3850,7 +4003,7 @@
   "apply_url": "https://apply.workable.com/capgemini-insurance/j/271DC1DC80/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3867,7 +4020,7 @@
   "apply_url": "https://apply.workable.com/capgemini-insurance/j/CDD63E3635/",
   "posted_at": null,
   "first_seen": "2026-11-19T09:52:41.488438Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3884,7 +4037,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/maskoidtechnologies/744000152648069-wordpress-developer?oga=true",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3901,7 +4054,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004487-site-reliability-engineer-on-prem-1-to-4-years-?oga=true",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3918,7 +4071,7 @@
   "apply_url": "https://zebra.wd501.myworkdayjobs.com/en-US/zebra_careers/job/Bengaluru-India/Computer-Vision-Developer-1_JR103371",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3935,7 +4088,7 @@
   "apply_url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Hyderabad---Phoenix-Aquila-India/Engineer-Associate-Engineer---AI---Automation-Engineer_JR105692",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3952,7 +4105,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -3969,7 +4122,7 @@
   "apply_url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -3986,7 +4139,7 @@
   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4003,7 +4156,7 @@
   "apply_url": "https://internationalcareers-bruker.icims.com/jobs/19842/graduate-apprenticeship-trainee---tech-support-%28non---it-software%29/job",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4020,7 +4173,7 @@
   "apply_url": "https://jobs.dayforcehcm.com/en-US/signanthealth/candidateportal/jobs/12541",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4037,7 +4190,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10595857/apply",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4054,7 +4207,7 @@
   "apply_url": "https://aresmgmt.wd1.myworkdayjobs.com/en-US/external/job/Mumbai-India/Analyst--Full-Stack-Developer--Credit-Technology-_R8709",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4071,7 +4224,7 @@
   "apply_url": "https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "surya"
   ],
@@ -4088,7 +4241,7 @@
   "apply_url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/AI-Engineer--Agentic-Systems--Quality-Engineering-_JR-022096",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4105,7 +4258,7 @@
   "apply_url": "https://apply.workable.com/botsync-1/j/4A201D8F01/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4122,7 +4275,7 @@
   "apply_url": "https://ksb.wd3.myworkdayjobs.com/en-US/ksb_externalcareersite/job/Pune/Associate-Software-Developer_JR_30575",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4139,7 +4292,7 @@
   "apply_url": "https://jobs.ashbyhq.com/aiprise/4994f7fc-b974-420f-9823-32d6c493f5c2",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4156,7 +4309,7 @@
   "apply_url": "https://mmc.wd1.myworkdayjobs.com/en-US/careers/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Apprenticeship-2027---Newcastle_R_369738",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4173,7 +4326,7 @@
   "apply_url": "https://joinus.juspay.in/?jobId=B-I01",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4190,7 +4343,7 @@
   "apply_url": "https://apply.workable.com/luxasia/j/CFF16F4372/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4207,7 +4360,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10557374/apply",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4224,7 +4377,7 @@
   "apply_url": "https://gxs.wd3.myworkdayjobs.com/en-US/grxst/job/Bangalore-India/Software-Engineering-Internship_R-2026-10-101982",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4241,7 +4394,7 @@
   "apply_url": "https://qualys.wd5.myworkdayjobs.com/en-US/careers/job/Pune/Software-Engineer_R0004973",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4258,7 +4411,7 @@
   "apply_url": "https://apply.workable.com/keywords-intl1/j/7117DE3ADC/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4268,6 +4421,23 @@
   "experience_type": "Unspecified"
  },
  {
+  "id": "36217e9bb1c03ec1b463be4d4c6ea4e29d7e590eebd7e17226ced04ca379bf7b",
+  "company": "Hewlett Packard Enterprise",
+  "title": "External Intern",
+  "location_raw": "Bengaluru, Karnātaka, India",
+  "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215487-1",
+  "posted_at": null,
+  "first_seen": "2026-11-18T11:13:29.236566Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
+  "sources": [
+   "sarthzk"
+  ],
+  "closed_at": null,
+  "role_category": "Other",
+  "city": "Bengaluru",
+  "experience_type": "Internship"
+ },
+ {
   "id": "385f14d04319745c85fe9813ffbe8daa06080e45ffa7e7339ef7c3fc2a1e07e8",
   "company": "GE Vernova",
   "title": "DT Intern",
@@ -4275,7 +4445,7 @@
   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Chennai/DT-Intern_R5027950-2",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4292,7 +4462,7 @@
   "apply_url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "surya"
   ],
@@ -4309,7 +4479,7 @@
   "apply_url": "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Mumbai-IND/Senior-Associate---Sr-Internal-Auditor_R260700175-1",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4326,7 +4496,7 @@
   "apply_url": "https://www.comeet.com/jobs/snapscale/C9.006/wordpress-web-developer/C2.F68",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4343,7 +4513,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10580010/apply",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4360,7 +4530,7 @@
   "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/College-Intern_1211843-2",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4377,7 +4547,7 @@
   "apply_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/IN---Chennai/Data-Analyst_45570",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4394,7 +4564,7 @@
   "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b35545bc-d131-467c-a046-2ba0f85874f6&jobId=628543",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4411,7 +4581,7 @@
   "apply_url": "https://dexcom.wd1.myworkdayjobs.com/en-US/dexcom/job/Bengaluru-India/SW-Development-Engineer-1---Android_JR117890",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4428,7 +4598,7 @@
   "apply_url": "https://r1rcm.wd1.myworkdayjobs.com/en-US/r1rcm/job/Noida-India/Software-Engineer-I_R260000006489",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4445,7 +4615,7 @@
   "apply_url": "https://internationalcareers-bruker.icims.com/jobs/19841/graduate-apprenticeship-trainee---tech-support-%28non-it-software%29/job",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4462,7 +4632,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003993-data-scientist-3-5-years-?oga=true",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4479,7 +4649,7 @@
   "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/External-Intern_1215491-3",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4496,7 +4666,7 @@
   "apply_url": "https://comscore.wd5.myworkdayjobs.com/en-US/external/job/IND---Pune-India/DevOps-Engineer_REQ1757-1",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4513,7 +4683,7 @@
   "apply_url": "https://international-medpace.icims.com/jobs/11932/job",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4530,7 +4700,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10580008/apply",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4547,7 +4717,7 @@
   "apply_url": "https://joinus.juspay.in/?jobId=PSE02",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4557,23 +4727,6 @@
   "experience_type": "Internship"
  },
  {
-  "id": "643a36b5131d1a61523d88ddec06d63668b3969dc035005e18990c4f052cf86c",
-  "company": "Airbus",
-  "title": "Internship_ FSTD",
-  "location_raw": "New Delhi",
-  "apply_url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021",
-  "posted_at": null,
-  "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "sarthzk"
-  ],
-  "closed_at": null,
-  "role_category": "Other",
-  "city": "Delhi NCR",
-  "experience_type": "Unspecified"
- },
- {
   "id": "6cad0dbec28b27b87f9fcbc35af546a21470866302d61ccb904f66d489999645",
   "company": "NVIDIA",
   "title": "PhD Intern - AI ML in Wireless L1/L2 - Fall 2026",
@@ -4581,7 +4734,7 @@
   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4598,7 +4751,7 @@
   "apply_url": "https://heinz.wd1.myworkdayjobs.com/en-US/kraftheinz_careers/job/Bengaluru---Brookfield-GCC/Data-Engineer-II_R-108264",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4615,7 +4768,7 @@
   "apply_url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8747986002",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4632,7 +4785,7 @@
   "apply_url": "https://dexcom.wd1.myworkdayjobs.com/en-US/dexcom/job/Bengaluru-India/SW-Development-Engineer-2---Android_JR117892",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4649,7 +4802,7 @@
   "apply_url": "https://heinz.wd1.myworkdayjobs.com/en-US/kraftheinz_careers/job/Bengaluru---Brookfield-GCC/Data-Engineer-II_R-108265",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4666,7 +4819,7 @@
   "apply_url": "https://joinus.juspay.in/?jobId=PDE01",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4683,7 +4836,7 @@
   "apply_url": "https://medline.wd5.myworkdayjobs.com/en-US/medline/job/Pune/Sr-Assoc-Developer-IT_R2615946",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4700,7 +4853,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4717,7 +4870,7 @@
   "apply_url": "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4734,7 +4887,7 @@
   "apply_url": "https://reliaquest.wd5.myworkdayjobs.com/en-US/reliaquest_careers/job/Pune-India-Office/Associate-Software-Development-Engineer-in-Test_R15081-1",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4744,23 +4897,6 @@
   "experience_type": "Fresher / New Grad"
  },
  {
-  "id": "812f24ad13a326495c9e959cb3ca615ad0c0208f986c995eb3f6d2711b4de101",
-  "company": "Global Payments",
-  "title": "Associate Client Server Software Analyst",
-  "location_raw": "Pune, India",
-  "apply_url": "https://tsys.wd1.myworkdayjobs.com/en-US/tsys/job/PUNE--INDIA/Associate-Client-Server-Software-Analyst_R0074925",
-  "posted_at": null,
-  "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Pune",
-  "experience_type": "Unspecified"
- },
- {
   "id": "8396b8d319fadf6d7e22c307a9192e02832b34342b6e98af34a87ab2aa5f8cc1",
   "company": "Sun King",
   "title": "SDE I - Backend",
@@ -4768,7 +4904,7 @@
   "apply_url": "https://sunking.pinpointhq.com/en/postings/9864ad7b-8726-43d6-88d6-55e00bc8cd62",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4785,7 +4921,7 @@
   "apply_url": "https://joinus.juspay.in/?jobId=DEV-BE04",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4802,7 +4938,7 @@
   "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8073655",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4819,7 +4955,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10551515/apply",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4836,7 +4972,7 @@
   "apply_url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4853,7 +4989,7 @@
   "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Research-PhD_1191423",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -4870,7 +5006,7 @@
   "apply_url": "https://lnw.wd5.myworkdayjobs.com/en-US/lightwonderexternalcareers/job/Bangalore-India/Associate-QA-Engineer--Software_R322807",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4887,7 +5023,7 @@
   "apply_url": "https://jobs.eu.lever.co/everseen/3f359b17-799c-4670-8d80-12a7afb56164",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4904,7 +5040,7 @@
   "apply_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8281055",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4921,7 +5057,7 @@
   "apply_url": "https://mmc.wd1.myworkdayjobs.com/en-US/mmc/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Apprenticeship-2027---Newcastle_R_369738-1",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4938,7 +5074,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/Data-Analyst-with-SQL-Python-Data-visualization_261001786",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4955,7 +5091,7 @@
   "apply_url": "https://outpace.in/careers/co/mumbai/46.A6D/data-analyst-arabic-job-code-72/all/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4972,7 +5108,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -4989,7 +5125,7 @@
   "apply_url": "https://apply.workable.com/bestex-research/j/A67145866A/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5006,7 +5142,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5023,7 +5159,7 @@
   "apply_url": "https://r1rcm.wd1.myworkdayjobs.com/en-US/r1rcm/job/Noida-India/Software-Engineer-I_R260000005491",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5040,7 +5176,7 @@
   "apply_url": "https://thales.wd3.myworkdayjobs.com/en-US/careers/job/Bangalore/Embedded-Software-Intern_R0347902",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5057,7 +5193,7 @@
   "apply_url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/Software-Engineer--Full-Stack-_2643323",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5074,7 +5210,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Autonomous-Infrastructure-and-Telemetry_2604257",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5091,7 +5227,7 @@
   "apply_url": "https://jobs.ashbyhq.com/span/98107b13-239e-4c8e-9597-350ab676239e",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5108,7 +5244,7 @@
   "apply_url": "https://joinus.juspay.in/?jobId=QE05",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5125,7 +5261,7 @@
   "apply_url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/IND-Bangalore-India-2-SEZ---WR/Associate-Engineer---Edge-AI_J000706103",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5142,7 +5278,7 @@
   "apply_url": "https://jobs.smartrecruiters.com/OteemoInc/744000160568304-associate-support-engineer-ai-platform?oga=true",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5159,7 +5295,7 @@
   "apply_url": "https://revvity.wd103.myworkdayjobs.com/en-US/external/job/Mumbai/Intern---Software-Developer_JR-045916",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5169,23 +5305,6 @@
   "experience_type": "Internship"
  },
  {
-  "id": "c3edfd8d7a90a9a1242e1ec1a1a8a3a6c8273f9a15ab638a20356397554c1bdd",
-  "company": "Upwind",
-  "title": "Junior Cloud Security Validation Engineer",
-  "location_raw": "India",
-  "apply_url": "https://www.upwind.io/careers/co/india/A9.F58/junior-cloud-security-validation-engineer/all#brxe-rkmjgc",
-  "posted_at": null,
-  "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "DevOps / Cloud",
-  "city": "Other India",
-  "experience_type": "Fresher / New Grad"
- },
- {
   "id": "c7ce5e9aed5026aa4dd847451a3d100d70187e4c002092dec9a03153bf2aa5ea",
   "company": "Amgen",
   "title": "Associate Data Scientist - Investment Analytics",
@@ -5193,7 +5312,7 @@
   "apply_url": "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/India---Hyderabad/Associate-Data-Scientist---Investment-Analytics_R-228276",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5210,7 +5329,7 @@
   "apply_url": "https://joinus.juspay.in/?jobId=DEV-BE02",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5227,7 +5346,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Hyderabad/Research-Intern--Physical-AI-and-GPU--PhD-_2604253",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5244,7 +5363,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5261,7 +5380,7 @@
   "apply_url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5278,7 +5397,7 @@
   "apply_url": "https://outpace.in/careers/co/mumbai/4C.D69/data-analyst-spanish-job-code-147/all/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5295,7 +5414,7 @@
   "apply_url": "https://www.amazon.jobs/jobs/10597397/apply",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5312,7 +5431,7 @@
   "apply_url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5329,7 +5448,7 @@
   "apply_url": "https://thales.wd3.myworkdayjobs.com/en-US/careers/job/Bangalore/Software-Intern_R0347867",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5346,7 +5465,7 @@
   "apply_url": "https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Chennai-India/Associate-Engineer---AI-services_R-151207",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5363,7 +5482,7 @@
   "apply_url": "https://wonderbotz.applytojob.com/apply/RbPIL43iH6/Junior-AI-Engineer",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5380,7 +5499,7 @@
   "apply_url": "https://outpace.in/careers/co/kolkata-mumbai/88.E6D/financial-data-analyst-job-code-172/all/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5397,7 +5516,7 @@
   "apply_url": "https://jobs.apple.com/en-us/details/200682312-0321",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5414,7 +5533,7 @@
   "apply_url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5431,7 +5550,7 @@
   "apply_url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5448,7 +5567,7 @@
   "apply_url": "https://reliaquest.wd5.myworkdayjobs.com/en-US/reliaquest_careers/job/Pune-India-Office/Associate-Software-Engineer_R15032",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5465,7 +5584,7 @@
   "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/Data-Analyst_261001964-1",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5482,7 +5601,7 @@
   "apply_url": "https://jobs.lever.co/beghouconsulting/c00e8839-ebc9-4a30-9473-b55ecec448db",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5499,7 +5618,7 @@
   "apply_url": "https://job-boards.greenhouse.io/connectwise/jobs/4731656005",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5516,7 +5635,7 @@
   "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---AI-Scale-Protocols---Simulation_2604255",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5526,23 +5645,6 @@
   "experience_type": "Internship"
  },
  {
-  "id": "f3949066949136d903a8b26ebdd00f4b85e3cd814ab5b792869cf32de6297a3f",
-  "company": "AspenTech",
-  "title": "Software Developer I - Install",
-  "location_raw": "Pune, India",
-  "apply_url": "https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Pune-EMR/Software-Developer-I--Install-_R9577",
-  "posted_at": null,
-  "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
-  "sources": [
-   "speedyapply"
-  ],
-  "closed_at": null,
-  "role_category": "Software Engineering",
-  "city": "Pune",
-  "experience_type": "Unspecified"
- },
- {
   "id": "f3cf012d74ff6718867a33406644b266f23510ba96ad28ea5d7e9f98aaf917bb",
   "company": "Generac",
   "title": "Software QA Engineer I",
@@ -5550,7 +5652,7 @@
   "apply_url": "https://generac.wd5.myworkdayjobs.com/en-US/externalcareers/job/Pune-India/Software-QA-Engineer-I_JR16397",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5567,7 +5669,7 @@
   "apply_url": "https://apply.workable.com/botsync-1/j/EB7973F45C/",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5584,7 +5686,7 @@
   "apply_url": "https://tiaa.wd1.myworkdayjobs.com/en-US/search/job/Mumbai-India/Associate---Full-Stack-Developer_R260400175-1",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5601,7 +5703,7 @@
   "apply_url": "https://job-boards.greenhouse.io/startree/jobs/6147925004",
   "posted_at": null,
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "speedyapply"
   ],
@@ -5618,7 +5720,7 @@
   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
   "posted_at": "2026-11-04T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5635,7 +5737,7 @@
   "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161162",
   "posted_at": "2026-10-29T00:00:00Z",
   "first_seen": "2026-12-15T21:11:57.892328Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5652,7 +5754,7 @@
   "apply_url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true",
   "posted_at": "2026-10-28T06:29:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "simplify",
    "surya"
@@ -5670,7 +5772,7 @@
   "apply_url": "https://stripe.com/jobs/search?gh_jid=8130876",
   "posted_at": "2026-10-28T00:00:00Z",
   "first_seen": "2026-11-20T09:39:49.105087Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "iitian_vibes",
    "speedyapply"
@@ -5688,7 +5790,7 @@
   "apply_url": "https://careers.adobe.com/us/en/job/R173016",
   "posted_at": "2026-10-19T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5705,7 +5807,7 @@
   "apply_url": "https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true",
   "posted_at": "2026-09-23T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "simplify",
    "surya"
@@ -5723,7 +5825,7 @@
   "apply_url": "https://jobs.ashbyhq.com/collinear-ai/ae85fd08-dfd8-42e5-9b3b-9921ba24742b/application?embed=true",
   "posted_at": "2026-09-21T14:19:49Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "simplify",
    "surya"
@@ -5741,7 +5843,7 @@
   "apply_url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
   "posted_at": "2026-09-21T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk",
    "speedyapply"
@@ -5759,7 +5861,7 @@
   "apply_url": "https://careers.qualcomm.com/careers/job/446719784824",
   "posted_at": "2026-09-09T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5776,7 +5878,7 @@
   "apply_url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414",
   "posted_at": "2026-09-07T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk",
    "speedyapply"
@@ -5794,7 +5896,7 @@
   "apply_url": "https://nxp.wd3.myworkdayjobs.com/careers/job/Bangalore/Technical-Internship-2027_R-10066434",
   "posted_at": "2026-09-07T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5811,7 +5913,7 @@
   "apply_url": "https://www.google.com/about/careers/applications/jobs/results/109375266236572358",
   "posted_at": "2026-09-07T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5828,7 +5930,7 @@
   "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393556978896",
   "posted_at": "2026-08-25T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
@@ -5845,7 +5947,7 @@
   "apply_url": "https://nxp.wd3.myworkdayjobs.com/careers/job/Noida/Internship----SoC--IP-Design---2024-_R-10052538",
   "posted_at": "2025-08-14T00:00:00Z",
   "first_seen": "2026-11-18T11:13:29.236566Z",
-  "last_seen": "2026-12-15T21:11:57.892328Z",
+  "last_seen": "2026-12-16T13:10:43.753996Z",
   "sources": [
    "sarthzk"
   ],
